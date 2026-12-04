@@ -10,4 +10,18 @@ h1 {
 }
 #PPS {
   font-size: 10px;
+  margin-bottom: 100px;
+}
+.upgrades {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  width: 800px;
+  height: 250px;
+}
+.upgrade {
+  width: 250px;
+  height: 200px;
+  background-color: black;
+  border: 10px solid white;
 }

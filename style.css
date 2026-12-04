@@ -1,0 +1,13 @@
+body {
+  background-color: black;
+  font-family: 'Silkscreen', monospace;
+}
+h1 {
+  color: white;
+  text-align: center;
+  margin: 5px;
+  font-size: 25px;
+}
+#PPS {
+  font-size: 10px;
+}
